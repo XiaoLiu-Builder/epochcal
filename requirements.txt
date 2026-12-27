@@ -1,0 +1,1 @@
+# epochcal has no hard third-party dependencies; Python 3.11+ standard library only.
